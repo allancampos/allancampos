@@ -1,65 +1,55 @@
-<p align="center">
-  <img src="https://github.com/allancampos/allancampos/blob/main/assets/ac-logo.gif" width="120" alt="AC Logo" />
-</p>
+# Hi, I'm Allan Campos 👋
 
-<h1 align="center">Hi, I'm Allan Campos 👋</h1>
-<p align="center">🚀 Python Developer | 💻 IT Enthusiast | 🇮🇪 Based in Dublin, Ireland</p>
+**Python backend developer in Dublin, Ireland 🇮🇪**
 
----
+I build REST APIs with Python and FastAPI. I have a Higher Diploma in Science in Computing and 4+ years of professional experience in IT.
 
-### 💼 About Me
+I'm looking for **junior Python, backend or full-stack** roles in Dublin.
 
-- 🎯 Focused on building **robust backend systems** with Python
-- 📚 Currently completing the **Meta Back-End Developer Certificate**
-- 🧠 Background in IT +4 years of hands-on professional experience
-- 🌍 Fully eligible to work in Ireland (Stamp 1)
-- 💬 I'm open to **junior Python developer**, **backend**, or **full-stack** roles
+## Projects
 
----
+### [AuthCore API](https://github.com/allancampos/authcore-api)
 
-### 🛠️ Tech Stack
+User accounts API with registration, email verification, login, password reset and roles. Refresh tokens work only once, and logging out takes effect immediately.
 
-| Backend       | Databases         | Tools & DevOps     | Frontend     |
-|---------------|-------------------|---------------------|--------------|
-| Python        | MongoDB        | Git / GitHub        | HTML / CSS   |
-| Flask         | Oracle            | Postman             | JavaScript   |
-| FastAPI (learning) | MySQL  | Docker (learning)   | React (basic)|
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Redis` `Docker` `GitHub Actions`
 
----
-<!-- 
-### 📂 Featured Projects
+### [AnimeRadar](https://github.com/allancampos/anime-radar)
 
-> 💡 *Click the repo name to explore more.*
+Anime rankings, seasons, schedules and search, with a small React frontend. It caches data from the Jikan API and keeps serving it when Jikan is slow or down.
 
-- 🔧 [**Flask REST API - Task Manager**](https://github.com/allancampos/flask-task-manager)  
-  A full CRUD API with user auth, PostgreSQL, and JWT.
+`FastAPI` `SQLAlchemy` `SQLite` `pytest` `React`
 
-- 🌐 [**Personal Portfolio Site**](https://github.com/allancampos/portfolio)  
-  Showcasing projects and skills using Flask & HTML/CSS.
+### [ATMOS](https://github.com/allancampos/weather-api) (in development)
 
-- 🧹 [**Python Automation Scripts**](https://github.com/allancampos/python-utilities)  
-  Useful mini tools to clean files, rename folders, scrape data, etc.
+Weather platform. The backend foundation is in place, and the weather features come next.
 
----
- -->
-### 📈 GitHub Stats
+`FastAPI` `PostgreSQL` `Redis` `Docker`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=allancampos&show_icons=true&theme=radical" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=allancampos&layout=compact&theme=radical" alt="Top languages" />
-</p>
+<details>
+<summary>College projects (2020)</summary>
 
----
+- [Bug tracker API](https://github.com/allancampos/fields-bugtracker): Node.js and MongoDB
+- [Library system](https://github.com/allancampos/library-system): Java
+- [TalkApp](https://github.com/allancampos/talkapp): mobile app with React Native and TypeScript
 
-### 📫 Let's Connect
+</details>
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/allanborgescampos)  
-- 📧 Email: allanbscs@gmail.com  
-- 🧠 Portfolio Site: [allancampos.dev](https://allancampos.dev) *(coming soon)*  
+## Tech stack
 
----
+| Area | Technologies |
+| --- | --- |
+| Backend | Python, FastAPI, Flask |
+| Databases | PostgreSQL, MySQL, Oracle, MongoDB, Redis |
+| Tools | Git, GitHub, Docker, Postman, pytest |
+| Frontend | HTML, CSS, JavaScript, React (basic) |
 
-<p align="center">
-  🔍 Actively looking for **Python developer opportunities** in **Dublin** 🇮🇪  
-  👉 Let's build something great together!
-</p>
+## About me
+
+- 📚 Completing the **Meta Back-End Developer Certificate**
+- 🌍 Eligible to work in Ireland (Stamp 1)
+
+## Contact
+
+- LinkedIn: [allanborgescampos](https://www.linkedin.com/in/allanborgescampos)
+- Email: [allanbscs@gmail.com](mailto:allanbscs@gmail.com)
