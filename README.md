@@ -1,4 +1,4 @@
-# Hi, I'm Allan Campos 👋
+# Hi, I'm Allan Campos 
 
 **Python backend developer in Dublin, Ireland 🇮🇪**
 
