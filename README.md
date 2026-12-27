@@ -4,7 +4,8 @@ I build backend APIs with Python and FastAPI, and I bring 4+ years of experience
 
 **Open to junior Software Engineer, Python and Backend roles in Dublin.** I'm also studying AI engineering.
 
-[LinkedIn](https://www.linkedin.com/in/allanbcampos) · [allanbscs@gmail.com](mailto:allanbscs@gmail.com)
+<a href="https://www.linkedin.com/in/allanbcampos"><img src="assets/badges/linkedin.svg" height="28" alt="LinkedIn" /></a>
+<a href="mailto:allanbscs@gmail.com"><img src="assets/badges/email.svg" height="28" alt="Email" /></a>
 
 ## Projects
 
@@ -21,12 +22,34 @@ I build backend APIs with Python and FastAPI, and I bring 4+ years of experience
 
 ## Tech stack
 
-| Area | Technologies |
-| --- | --- |
-| Backend | Python, FastAPI, Flask |
-| Databases | PostgreSQL, MySQL, Oracle, MongoDB, Redis |
-| Tools | Git, GitHub Actions, Docker, Postman, pytest |
-| Frontend | HTML, CSS, JavaScript, React (basic) |
+### Languages
+
+<img src="assets/badges/python.svg" height="28" alt="Python" />
+<img src="assets/badges/javascript.svg" height="28" alt="JavaScript" />
+<img src="assets/badges/html5.svg" height="28" alt="HTML5" />
+<img src="assets/badges/css3.svg" height="28" alt="CSS3" />
+
+### Frameworks
+
+<img src="assets/badges/fastapi.svg" height="28" alt="FastAPI" />
+<img src="assets/badges/flask.svg" height="28" alt="Flask" />
+<img src="assets/badges/react.svg" height="28" alt="React" />
+
+### Databases
+
+<img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL" />
+<img src="assets/badges/mysql.svg" height="28" alt="MySQL" />
+<img src="assets/badges/oracle.svg" height="28" alt="Oracle" />
+<img src="assets/badges/mongodb.svg" height="28" alt="MongoDB" />
+<img src="assets/badges/redis.svg" height="28" alt="Redis" />
+
+### Tools
+
+<img src="assets/badges/git.svg" height="28" alt="Git" />
+<img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions" />
+<img src="assets/badges/docker.svg" height="28" alt="Docker" />
+<img src="assets/badges/postman.svg" height="28" alt="Postman" />
+<img src="assets/badges/pytest.svg" height="28" alt="pytest" />
 
 ## Work with me
 
