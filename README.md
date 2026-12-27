@@ -24,32 +24,40 @@ I build backend APIs with Python and FastAPI, and I bring 4+ years of experience
 
 ### Languages
 
-<img src="assets/badges/python.svg" height="28" alt="Python" />
-<img src="assets/badges/javascript.svg" height="28" alt="JavaScript" />
-<img src="assets/badges/html5.svg" height="28" alt="HTML5" />
-<img src="assets/badges/css3.svg" height="28" alt="CSS3" />
+<p>
+  <img src="assets/badges/python.svg" height="28" alt="Python" />
+  <img src="assets/badges/javascript.svg" height="28" alt="JavaScript" />
+  <img src="assets/badges/html5.svg" height="28" alt="HTML5" />
+  <img src="assets/badges/css3.svg" height="28" alt="CSS3" />
+</p>
 
 ### Frameworks
 
-<img src="assets/badges/fastapi.svg" height="28" alt="FastAPI" />
-<img src="assets/badges/flask.svg" height="28" alt="Flask" />
-<img src="assets/badges/react.svg" height="28" alt="React" />
+<p>
+  <img src="assets/badges/fastapi.svg" height="28" alt="FastAPI" />
+  <img src="assets/badges/flask.svg" height="28" alt="Flask" />
+  <img src="assets/badges/react.svg" height="28" alt="React" />
+</p>
 
 ### Databases
 
-<img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL" />
-<img src="assets/badges/mysql.svg" height="28" alt="MySQL" />
-<img src="assets/badges/oracle.svg" height="28" alt="Oracle" />
-<img src="assets/badges/mongodb.svg" height="28" alt="MongoDB" />
-<img src="assets/badges/redis.svg" height="28" alt="Redis" />
+<p>
+  <img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL" />
+  <img src="assets/badges/mysql.svg" height="28" alt="MySQL" />
+  <img src="assets/badges/oracle.svg" height="28" alt="Oracle" />
+  <img src="assets/badges/mongodb.svg" height="28" alt="MongoDB" />
+  <img src="assets/badges/redis.svg" height="28" alt="Redis" />
+</p>
 
 ### Tools
 
-<img src="assets/badges/git.svg" height="28" alt="Git" />
-<img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions" />
-<img src="assets/badges/docker.svg" height="28" alt="Docker" />
-<img src="assets/badges/postman.svg" height="28" alt="Postman" />
-<img src="assets/badges/pytest.svg" height="28" alt="pytest" />
+<p>
+  <img src="assets/badges/git.svg" height="28" alt="Git" />
+  <img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions" />
+  <img src="assets/badges/docker.svg" height="28" alt="Docker" />
+  <img src="assets/badges/postman.svg" height="28" alt="Postman" />
+  <img src="assets/badges/pytest.svg" height="28" alt="pytest" />
+</p>
 
 ## Work with me
 
