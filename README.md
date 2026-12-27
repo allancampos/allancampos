@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Allan Campos, Software Engineer. Python backend, Dublin, Ireland." />
+<img src="assets/banner.svg" width="100%" alt="Allan Campos, Software Engineer. Dublin, Ireland." />
 
 I build backend APIs with Python and FastAPI, and I bring 4+ years of experience in databases and IT support.
 
