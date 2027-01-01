@@ -63,4 +63,4 @@ I build backend APIs with Python and FastAPI, and I bring 4+ years of experience
 
 - **Hiring?** Email [allanbscs@gmail.com](mailto:allanbscs@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/allanbcampos).
 - **Work eligibility:** eligible to work in Ireland (Stamp 1).
-- **My agency:** [campozai.com](https://campozai.com)
+- **My agency:** [campoztech.com](https://campoztech.com)
